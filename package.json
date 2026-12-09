@@ -1,0 +1,1 @@
+{"description":"An AI agent that scouts the long tail of Solana tokens with the CoinGecko API — Superteam Earn Long Tail Hackathon (AI Agents track).","engines":{"node":">=20"},"license":"MIT","main":"server.js","name":"longtail-scout","scripts":{"start":"node server.js","test":"node test/smoke.mjs"},"type":"module","version":"1.0.0"}
