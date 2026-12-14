@@ -5,6 +5,14 @@
 Built for the **Superteam Earn — Long Tail Hackathon (CoinGecko API × Solana)**,
 **AI Agents** track.
 
+**Demo video (under 3 minutes):** https://youtu.be/UXo-XZkRy7k
+
+![LongTail Scout dashboard](screenshots/dashboard.png)
+
+![Token verdict with Solana mint and Solscan link](screenshots/verdict.png)
+
+![Ask the Scout](screenshots/ask-the-scout.png)
+
 Thousands of Solana-ecosystem tokens sit in the long tail on CoinGecko.
 Dashboards rank by market cap, so small tokens are only noticed after they
 have already moved — or already rugged. LongTail Scout is an autonomous
@@ -58,6 +66,7 @@ node server.js          # http://localhost:8787
 npm test                # smoke test against the live CoinGecko API
 ```
 
+Copy `.env.example` to `.env` for configuration (no real keys in the repo).
 Optional: a free CoinGecko **Demo** API key raises the rate limit —
 
 ```bash
@@ -78,6 +87,13 @@ Environment: `PORT` (default 8787), `SCAN_INTERVAL_MIN` (default 15).
 - `public/index.html` — dashboard UI
 - `test/smoke.mjs` — live-API smoke test
 - `DEMO_SCRIPT.md` — ≤3-minute demo video shot list + narration
+
+## Data attribution
+
+Market data is provided by the [CoinGecko API](https://www.coingecko.com/en/api)
+and attributed in the app UI ("powered by the CoinGecko API") wherever it is
+shown. Solana mint verification links point to the
+[Solscan](https://solscan.io) explorer.
 
 ## Disclaimer
 
